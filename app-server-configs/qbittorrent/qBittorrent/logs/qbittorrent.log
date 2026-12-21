@@ -749,3 +749,4 @@
 (W) 2026-12-20T02:33:24 - Couldn't load WebUI translation for selected locale (C).
 (N) 2026-12-20T02:33:24 - WebUI: Now listening on IP: *, port: 8080
 (W) 2026-12-20T02:33:55 - Couldn't download IP geolocation database file. Reason: The connection to the remote server timed out
+(I) 2026-12-20T02:53:26 - Detected external IP. IP: "87.78.80.83"
