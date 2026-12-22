@@ -750,3 +750,80 @@
 (N) 2026-12-20T02:33:24 - WebUI: Now listening on IP: *, port: 8080
 (W) 2026-12-20T02:33:55 - Couldn't download IP geolocation database file. Reason: The connection to the remote server timed out
 (I) 2026-12-20T02:53:26 - Detected external IP. IP: "87.78.80.83"
+(N) 2026-12-21T11:35:18 - qBittorrent termination initiated
+(N) 2026-12-21T11:35:18 - Saving resume data completed.
+(N) 2026-12-21T11:35:18 - BitTorrent session successfully finished.
+(N) 2026-12-21T11:35:18 - qBittorrent is now ready to exit
+(N) 2026-12-21T11:43:31 - qBittorrent v5.2.1 started. Process ID: 152
+(N) 2026-12-21T11:43:31 - Using config directory: /config/qBittorrent
+(N) 2026-12-21T11:43:31 - Trying to listen on the following list of IP addresses: "0.0.0.0:6881,[::]:6881"
+(I) 2026-12-21T11:43:31 - Peer ID: "-qB5210-"
+(I) 2026-12-21T11:43:31 - HTTP User-Agent: "qBittorrent/5.2.1"
+(I) 2026-12-21T11:43:31 - Distributed Hash Table (DHT) support: ON
+(I) 2026-12-21T11:43:31 - Local Peer Discovery support: ON
+(I) 2026-12-21T11:43:31 - Peer Exchange (PeX) support: ON
+(I) 2026-12-21T11:43:31 - Anonymous mode: OFF
+(I) 2026-12-21T11:43:31 - Encryption support: ON
+(I) 2026-12-21T11:43:31 - Successfully listening on IP. IP: "127.0.0.1". Port: "TCP/6881"
+(I) 2026-12-21T11:43:31 - Successfully listening on IP. IP: "127.0.0.1". Port: "UTP/6881"
+(I) 2026-12-21T11:43:31 - Successfully listening on IP. IP: "172.17.0.2". Port: "TCP/6881"
+(I) 2026-12-21T11:43:31 - Successfully listening on IP. IP: "172.17.0.2". Port: "UTP/6881"
+(I) 2026-12-21T11:43:31 - Successfully listening on IP. IP: "::1". Port: "TCP/6881"
+(I) 2026-12-21T11:43:31 - Successfully listening on IP. IP: "::1". Port: "UTP/6881"
+(I) 2026-12-21T11:43:31 - IP geolocation database loaded. Type: DBIP-Country-Lite. Build time: Sun Nov 1 03:47:39 2026.
+(N) 2026-12-21T11:43:31 - Using custom WebUI. Location: "/config/webui".
+(W) 2026-12-21T11:43:31 - Couldn't load WebUI translation for selected locale (C).
+(N) 2026-12-21T11:43:31 - WebUI: Now listening on IP: *, port: 8080
+(I) 2026-12-21T11:43:31 - Detected external IP. IP: "87.78.80.83"
+(I) 2026-12-21T11:43:32 - IP geolocation database loaded. Type: DBIP-Country-Lite. Build time: Tue Dec 1 03:37:53 2026.
+(I) 2026-12-21T11:43:32 - Successfully updated IP geolocation database.
+(N) 2026-12-21T12:06:09 - qBittorrent termination initiated
+(N) 2026-12-21T12:06:09 - Saving resume data completed.
+(N) 2026-12-21T12:06:09 - BitTorrent session successfully finished.
+(N) 2026-12-21T12:06:09 - qBittorrent is now ready to exit
+(N) 2026-12-21T12:20:07 - qBittorrent v5.2.1 started. Process ID: 152
+(N) 2026-12-21T12:20:07 - Using config directory: /config/qBittorrent
+(N) 2026-12-21T12:20:07 - Trying to listen on the following list of IP addresses: "0.0.0.0:6881,[::]:6881"
+(I) 2026-12-21T12:20:07 - Peer ID: "-qB5210-"
+(I) 2026-12-21T12:20:07 - HTTP User-Agent: "qBittorrent/5.2.1"
+(I) 2026-12-21T12:20:07 - Distributed Hash Table (DHT) support: ON
+(I) 2026-12-21T12:20:07 - Local Peer Discovery support: ON
+(I) 2026-12-21T12:20:07 - Peer Exchange (PeX) support: ON
+(I) 2026-12-21T12:20:07 - Anonymous mode: OFF
+(I) 2026-12-21T12:20:07 - Encryption support: ON
+(I) 2026-12-21T12:20:07 - Successfully listening on IP. IP: "127.0.0.1". Port: "TCP/6881"
+(I) 2026-12-21T12:20:07 - Successfully listening on IP. IP: "127.0.0.1". Port: "UTP/6881"
+(I) 2026-12-21T12:20:07 - Successfully listening on IP. IP: "172.17.0.2". Port: "TCP/6881"
+(I) 2026-12-21T12:20:07 - Successfully listening on IP. IP: "172.17.0.2". Port: "UTP/6881"
+(I) 2026-12-21T12:20:07 - Successfully listening on IP. IP: "::1". Port: "TCP/6881"
+(I) 2026-12-21T12:20:07 - Successfully listening on IP. IP: "::1". Port: "UTP/6881"
+(I) 2026-12-21T12:20:07 - IP geolocation database loaded. Type: DBIP-Country-Lite. Build time: Tue Dec 1 03:37:53 2026.
+(N) 2026-12-21T12:20:07 - Using custom WebUI. Location: "/config/webui".
+(W) 2026-12-21T12:20:07 - Couldn't load WebUI translation for selected locale (C).
+(N) 2026-12-21T12:20:07 - WebUI: Now listening on IP: *, port: 8080
+(I) 2026-12-21T12:20:07 - Detected external IP. IP: "87.78.80.83"
+(N) 2026-12-21T14:12:20 - qBittorrent termination initiated
+(N) 2026-12-21T14:12:20 - Saving resume data completed.
+(N) 2026-12-21T14:12:20 - BitTorrent session successfully finished.
+(N) 2026-12-21T14:12:20 - qBittorrent is now ready to exit
+(N) 2026-12-21T14:15:35 - qBittorrent v5.2.1 started. Process ID: 151
+(N) 2026-12-21T14:15:35 - Using config directory: /config/qBittorrent
+(N) 2026-12-21T14:15:35 - Trying to listen on the following list of IP addresses: "0.0.0.0:6881,[::]:6881"
+(I) 2026-12-21T14:15:35 - Peer ID: "-qB5210-"
+(I) 2026-12-21T14:15:35 - HTTP User-Agent: "qBittorrent/5.2.1"
+(I) 2026-12-21T14:15:35 - Distributed Hash Table (DHT) support: ON
+(I) 2026-12-21T14:15:35 - Local Peer Discovery support: ON
+(I) 2026-12-21T14:15:35 - Peer Exchange (PeX) support: ON
+(I) 2026-12-21T14:15:35 - Anonymous mode: OFF
+(I) 2026-12-21T14:15:35 - Encryption support: ON
+(I) 2026-12-21T14:15:35 - Successfully listening on IP. IP: "127.0.0.1". Port: "TCP/6881"
+(I) 2026-12-21T14:15:35 - Successfully listening on IP. IP: "127.0.0.1". Port: "UTP/6881"
+(I) 2026-12-21T14:15:35 - Successfully listening on IP. IP: "172.17.0.2". Port: "TCP/6881"
+(I) 2026-12-21T14:15:35 - Successfully listening on IP. IP: "172.17.0.2". Port: "UTP/6881"
+(I) 2026-12-21T14:15:35 - Successfully listening on IP. IP: "::1". Port: "TCP/6881"
+(I) 2026-12-21T14:15:35 - Successfully listening on IP. IP: "::1". Port: "UTP/6881"
+(I) 2026-12-21T14:15:35 - IP geolocation database loaded. Type: DBIP-Country-Lite. Build time: Tue Dec 1 03:37:53 2026.
+(N) 2026-12-21T14:15:35 - Using custom WebUI. Location: "/config/webui".
+(W) 2026-12-21T14:15:35 - Couldn't load WebUI translation for selected locale (C).
+(N) 2026-12-21T14:15:35 - WebUI: Now listening on IP: *, port: 8080
+(I) 2026-12-21T14:15:40 - Detected external IP. IP: "87.78.80.83"
