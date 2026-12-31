@@ -828,3 +828,5 @@
 (N) 2026-12-21T14:15:35 - WebUI: Now listening on IP: *, port: 8080
 (I) 2026-12-21T14:15:40 - Detected external IP. IP: "87.78.80.83"
 (I) 2026-12-22T05:26:57 - Detected external IP. IP: "213.168.111.102"
+(I) 2026-12-30T03:32:44 - Detected external IP. IP: "78.35.236.156"
+(I) 2026-12-30T05:24:15 - Detected external IP. IP: "89.0.152.178"
